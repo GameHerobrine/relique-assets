@@ -1,0 +1,2 @@
+Fixed inability to generate maparts without laddering enabled
+Fixed NewChunks rendering below liquids
